@@ -1,0 +1,16 @@
+export const artists=[
+  {name:"THE ORAL CIGARETTES", artistid:"4rqJz9fE9prZvQd8WsQv6q"},
+  {name:"ONE OK ROCK", artistid:"7k73EtZwoPs516ZxE72KsO"},
+  {name:"SixTONES", artistid:"7dhueqtbx2NVq1leXyqaNl"},
+  {name:"ELLEGARDEN", artistid:"3cbd5GWGOknxmFAe77MDbk"},
+  {name:"coldrain", artistid:"4pCVGaLWxDe4d8bsjsnmUM"},
+  {name:"HEY-SMITH", artistid:"180SgP7FcRAhmrgwuNTvhL"},
+  {name:"コレサワ", artistid:"6sX1XKgDIiAcVZof0SgWUe"},
+  {name:"THE ORAL CIGARETTES", artistid:"4rqJz9fE9prZvQd8WsQv6q"},
+  {name:"ONE OK ROCK", artistid:"7k73EtZwoPs516ZxE72KsO"},
+  {name:"SixTONES", artistid:"7dhueqtbx2NVq1leXyqaNl"},
+  {name:"ELLEGARDEN", artistid:"3cbd5GWGOknxmFAe77MDbk"},
+  {name:"coldrain", artistid:"4pCVGaLWxDe4d8bsjsnmUM"},
+  {name:"HEY-SMITH", artistid:"180SgP7FcRAhmrgwuNTvhL"},
+  {name:"コレサワ", artistid:"6sX1XKgDIiAcVZof0SgWUe"},
+]
